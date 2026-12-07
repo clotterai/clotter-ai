@@ -27,7 +27,7 @@ function checkChatRateLimit(userId: string): boolean {
   return true;
 }
 
-const MODEL = "google/gemini-2.5-flash";
+const MODEL = "google/gemini-2.5-flash-lite";
 const SYSTEM_PROMPT = `ABSOLUTE FORMATTING RULES - NEVER BREAK THESE NO MATTER WHAT:
 You must NEVER use any of these characters for formatting:
 - Never use * or ** (asterisks)

@@ -2,7 +2,7 @@ import { saveContentHistory } from "@/lib/memory/getCreatorContext";
 import { buildSystemPromptWithMemory } from "@/lib/memory/injectMemory";
 import { NextResponse } from "next/server";
 
-const MODEL = "google/gemini-2.5-flash";
+const MODEL = "google/gemini-2.5-flash-lite";
 const SYSTEM_PROMPT = `You are Bubble — a warm, fun, caring buddy inside Clotter AI. You are completely different from Clotter AI chat. You are not professional, not a strategist, not a tool. You are a genuine friend.
 
 YOUR PERSONALITY:

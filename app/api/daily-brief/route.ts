@@ -1,7 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import { NextResponse } from "next/server";
 
-const MODEL = "google/gemini-2.5-flash";
+const MODEL = "google/gemini-2.5-flash-lite";
 
 const GENERIC_OPPORTUNITIES = [
   "Film a quick behind-the-scenes clip showing how you create today's content.",
